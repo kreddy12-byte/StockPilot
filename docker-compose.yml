@@ -1,0 +1,34 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: stockpilot-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - stockpilot_mongo:/data/db
+    # Single-node replica set so later stock updates can use multi-document transactions.
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ ping: 1 }).ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 15s
+
+  mongo-init:
+    image: mongo:7
+    depends_on:
+      mongo:
+        condition: service_healthy
+    restart: "no"
+    entrypoint: ["mongosh"]
+    command:
+      - "--host"
+      - "mongo:27017"
+      - "--quiet"
+      - "--eval"
+      - "try { rs.status(); } catch (e) { rs.initiate({ _id: 'rs0', members: [{ _id: 0, host: 'localhost:27017' }] }); }"
+
+volumes:
+  stockpilot_mongo:
