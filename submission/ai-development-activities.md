@@ -5,7 +5,7 @@
 
 StockPilot was built with AI assistance in Cursor. The assistant drafted implementation and documentation from the requested milestones. Generated work was reviewed and checked against the running app, the API tests, and the browser rather than accepted without verification.
 
-No Code0 prompt, log, or interaction is on record for this project. The Cursor-assisted work below is not attributed to Code0.
+The five activities below are Cursor implementation work. They are not Code0 contributions. Code0 was used later for a repository audit, described after those activities. No Code0 prompts are included. No Code0 implementation was completed or independently verified.
 
 ## 1. MERN Project Setup and Application Architecture
 
@@ -102,10 +102,30 @@ No Code0 prompt, log, or interaction is on record for this project. The Cursor-a
 
 ---
 
+## 6. Code0 repository audit
+
+**Development activity:** A later read of the finished repository. This was not part of the implementation.
+
+**What Code0 did:**
+- Inspected stock handling, authentication, rate limiting, and the tests.
+- Identified potential concurrency concerns in stock updates and suggested improvements.
+- Attempted to run the tests. MongoDB was unavailable, so the tests did not run.
+- Began investigating a concurrency fix, then stopped because its OpenRouter quota was exhausted.
+
+**What was not done:**
+- No Code0 code change was completed.
+- No Code0 test result is available.
+- The suggested concurrency improvements were not independently verified.
+- No Code0 prompts are included here.
+
+**Outcome:** The audit ended unfinished. The StockPilot implementation remains the Cursor work described above.
+
+---
+
 ## Overall AI Development Experience
 
-Cursor was the recorded development assistant for this project. Its suggestions were reviewed and validated through code inspection, automated tests, API checks, database behavior, and browser-based verification.
+Cursor was the development assistant for the implementation. Its suggestions were reviewed and validated through code inspection, automated tests, API checks, database behavior, and browser-based verification.
 
-The development process focused on understanding the drafted implementation, validating its behavior, and ensuring that the final application remained maintainable and functional. No Code0 prompt, log, or interaction is included, and the Cursor-assisted work is not attributed to Code0.
+Code0 was used only for the later repository audit. That audit did not complete an implementation or a test run. The development process focused on understanding the drafted implementation, validating its behavior, and ensuring that the final application remained maintainable and functional.
 
 **GitHub Repository:** https://github.com/kreddy12-byte/StockPilot
