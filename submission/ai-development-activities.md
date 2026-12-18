@@ -1,17 +1,16 @@
 # AI-Assisted Development Activities
 
-**Project:** StockPilot – Inventory Management System  
-**Recorded assistant:** Cursor
+**Project:** StockPilot – Inventory Management System
 
-StockPilot was built with AI assistance in Cursor. The assistant drafted implementation and documentation from the requested milestones. Generated work was reviewed and checked against the running app, the API tests, and the browser rather than accepted without verification.
+StockPilot was built with AI assistance. The assistant drafted implementation and documentation from the requested milestones. Generated work was reviewed and checked against the running app, the API tests, and the browser rather than accepted without verification.
 
-The five activities below are Cursor implementation work. They are not Code0 contributions. Code0 was used later for a repository audit, described after those activities. No Code0 prompts are included. No Code0 implementation was completed or independently verified.
+The five activities below describe that implementation. Code0 was used later for a repository audit, described in section 6. No Code0 prompts are included. No Code0 implementation was completed or independently verified.
 
 ## 1. MERN Project Setup and Application Architecture
 
 **Development activity:** Initial project setup and backend/frontend structure.
 
-**AI assistance in Cursor:**
+**AI assistance:**
 - Assisted with establishing the React + Vite frontend and Node.js + Express backend.
 - Helped organize routes, controllers, models, middleware, and shared frontend components.
 - Assisted with application configuration and MongoDB integration.
@@ -28,7 +27,7 @@ The five activities below are Cursor implementation work. They are not Code0 con
 
 **Development activity:** User registration, login, authentication, and access control.
 
-**AI assistance in Cursor:**
+**AI assistance:**
 - Assisted with user model and authentication API implementation.
 - Helped implement password hashing and JWT-based authentication.
 - Assisted with authentication middleware and protected frontend routes.
@@ -46,7 +45,7 @@ The five activities below are Cursor implementation work. They are not Code0 con
 
 **Development activity:** Core inventory management functionality.
 
-**AI assistance in Cursor:**
+**AI assistance:**
 - Assisted with product and category CRUD operations.
 - Helped implement SKU validation and user-specific data ownership.
 - Assisted with stock-in and stock-out operations.
@@ -66,7 +65,7 @@ The five activities below are Cursor implementation work. They are not Code0 con
 
 **Development activity:** Frontend refinement and user experience improvements.
 
-**AI assistance in Cursor:**
+**AI assistance:**
 - Assisted with reusable UI components and consistent styling.
 - Helped refine dashboard cards, charts, product pages, and inventory screens.
 - Supported responsive layouts for desktop, tablet, and mobile.
@@ -85,7 +84,7 @@ The five activities below are Cursor implementation work. They are not Code0 con
 
 **Development activity:** Quality checks, project documentation, and submission preparation.
 
-**AI assistance in Cursor:**
+**AI assistance:**
 - Assisted with test and documentation improvements.
 - Helped refine README setup and installation instructions.
 - Supported debugging and final implementation reviews.
@@ -118,14 +117,14 @@ The five activities below are Cursor implementation work. They are not Code0 con
 - The suggested concurrency improvements were not independently verified.
 - No Code0 prompts are included here.
 
-**Outcome:** The audit ended unfinished. The StockPilot implementation remains the Cursor work described above.
+**Outcome:** The audit ended unfinished. Sections 1–5 describe the implementation that was already in the repository.
 
 ---
 
 ## Overall AI Development Experience
 
-Cursor was the development assistant for the implementation. Its suggestions were reviewed and validated through code inspection, automated tests, API checks, database behavior, and browser-based verification.
+The implementation suggestions were reviewed and validated through code inspection, automated tests, API checks, database behavior, and browser-based verification.
 
-Code0 was used only for the later repository audit. That audit did not complete an implementation or a test run. The development process focused on understanding the drafted implementation, validating its behavior, and ensuring that the final application remained maintainable and functional.
+Code0 was used for the later repository audit. That audit did not complete an implementation or a test run. The development process focused on understanding the drafted implementation, validating its behavior, and ensuring that the final application remained maintainable and functional.
 
 **GitHub Repository:** https://github.com/kreddy12-byte/StockPilot

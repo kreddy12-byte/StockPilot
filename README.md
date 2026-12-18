@@ -170,7 +170,7 @@ The test command runs files one at a time. Every test file refuses to connect un
 
 ## AI-Assisted Development Experience
 
-StockPilot was built with AI assistance in Cursor. The assistant drafted structure, implementation, and documentation from the requested milestones. Each result was reviewed in the project and checked against the running app, the API tests, and the browser. This section does not include prompts or tool logs. That implementation work is not attributed to Code0.
+StockPilot was built with AI assistance. The assistant drafted structure, implementation, and documentation from the requested milestones. Each result was reviewed in the project and checked against the running app, the API tests, and the browser. This section does not include prompts or tool logs.
 
 After the implementation, Code0 was used for a repository audit. It inspected stock handling, authentication, rate limiting, and the tests. It identified potential concurrency concerns in stock updates and suggested improvements. It attempted to run the tests, but MongoDB was unavailable. It began investigating a concurrency fix and stopped because its OpenRouter quota was exhausted. No Code0 implementation was completed, and that audit was not independently verified. No Code0 prompts are included here.
 
