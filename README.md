@@ -167,3 +167,24 @@ The test command runs files one at a time. Every test file refuses to connect un
 - `/api/health` returns `database: disconnected`: check `docker compose ps`. The replica set can take a short time after the first boot. Restart the API after MongoDB is healthy.
 - Port 5000 or 5173 already in use: stop the other process or change `PORT` and the Vite proxy together.
 - Vite fails with `Application Control policy has blocked` on `rollup.win32-x64-msvc.node`: this machine blocks that native addon. The client `package.json` overrides `rollup` with `@rollup/wasm-node`, which is the WebAssembly build. Re-run `npm install` in `client` if you see the native error.
+
+## AI-Assisted Development Experience
+
+StockPilot was built with AI assistance in Cursor. The assistant drafted structure, implementation, and documentation from the requested milestones. Each result was reviewed in the project and checked against the running app, the API tests, and the browser. This section does not include prompts or tool logs. No Code0 prompt, log, or interaction is on record, so the Cursor-assisted work is not attributed to Code0.
+
+The work fell into five areas:
+
+1. **MERN setup and architecture.** The React and Vite client, the Express API, and the MongoDB connection were organized into separate frontend and backend responsibilities.
+2. **Authentication and protected routes.** Registration, login, password hashing, JWT checks, and the signed-in pages were added so each account sees only its own inventory.
+3. **Products and inventory operations.** Categories, products, SKU checks, stock in, stock out, movement history, and dashboard figures were added. Stock out cannot take quantity below zero.
+4. **Dashboard, responsive layout, and accessibility.** Shared page controls, the overview chart, and the inventory pages were refined for desktop, tablet, and mobile, including keyboard use and confirmation dialogs.
+5. **Testing, documentation, and final checks.** The API test suite, the client production build, the README, and the ignore rules were reviewed. The repository remote is https://github.com/kreddy12-byte/StockPilot.
+
+Independent checks covered the health endpoint and database connection, registration and login, invalid credentials, protected API access, product create and edit, stock quantity changes, movement history, account isolation, desktop and small-screen layouts, keyboard focus, and confirmation dialogs. The API tests run from `server` with `npm test`. The client build runs with `npm run build`. Browser passes covered the main inventory workflow. The screenshots are:
+
+- [Sign in](submission/screenshots/01-login.png)
+- [Overview](submission/screenshots/02-dashboard.png)
+- [Products](submission/screenshots/03-products.png)
+- [Product details](submission/screenshots/04-product-detail.png)
+- [Stock](submission/screenshots/05-stock.png)
+- [Movements](submission/screenshots/06-movements.png)
